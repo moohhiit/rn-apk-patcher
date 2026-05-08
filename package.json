@@ -19,11 +19,11 @@
     "delta-update",
     "ota-update"
   ],
-  "author": "Your Name <you@email.com>",
+  "author": "Mohit Sharma <moohiittsharmaa@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/rn-apk-patcher.git"
+    "url": "https://github.com/moohhiit/rn-apk-patcher.git"
   },
   "peerDependencies": {
     "react-native": "*",
