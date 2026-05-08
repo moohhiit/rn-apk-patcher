@@ -1,0 +1,23 @@
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion 34
+    ndkVersion "25.1.8937393"
+
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 34
+        externalNativeBuild {
+            cmake { abiFilters "armeabi-v7a", "arm64-v8a", "x86", "x86_64" }
+        }
+    }
+
+    externalNativeBuild {
+        cmake { path "CMakeLists.txt"; version "3.18.1" }
+    }
+}
+
+dependencies {
+    implementation 'com.facebook.react:react-native:+'
+    implementation 'androidx.core:core:1.10.0'
+}

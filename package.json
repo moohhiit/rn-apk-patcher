@@ -1,0 +1,41 @@
+{
+  "name": "rn-apk-patcher",
+  "version": "2.0.0",
+  "description": "The simplest APK delta-update library for React Native. One function call — that's it.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "android",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "android",
+    "apk",
+    "patch",
+    "bspatch",
+    "bsdiff",
+    "delta-update",
+    "ota-update"
+  ],
+  "author": "Your Name <you@email.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/rn-apk-patcher.git"
+  },
+  "peerDependencies": {
+    "react-native": "*",
+    "react-native-fs": ">=2.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react-native": "^0.72.0"
+  },
+  "codegenConfig": {
+    "name": "RnApkPatcher",
+    "type": "modules",
+    "jsSrcsDir": "src"
+  }
+}
